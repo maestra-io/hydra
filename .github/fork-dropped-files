@@ -1,0 +1,13 @@
+# Upstream (ory/hydra) workflows this fork does not run, deleted on purpose (issues-maestra#1858).
+# Upstream is merged by hand ("Sync fork"); no script in this repo does it. After a merge, git rm
+# these paths again and review every new upstream workflow before it lands enabled.
+.github/workflows/ci.yaml
+.github/workflows/closed_references.yml
+.github/workflows/codeql-analysis.yml
+.github/workflows/conventional_commits.yml
+.github/workflows/cve-scan.yaml
+.github/workflows/format.yml
+.github/workflows/labels.yml
+.github/workflows/milestone.yml
+.github/workflows/pm.yml
+.github/workflows/stale.yml
